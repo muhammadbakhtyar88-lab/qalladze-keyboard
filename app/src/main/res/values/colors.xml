@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="q_default_bg">#D6D9DD</color>
+    <color name="q_default_key">#E6E9EC</color>
+    <color name="q_default_text">#FFFFFF</color>
+
+    <color name="q_theme_1">#1F242D</color>
+    <color name="q_theme_2">#0F172A</color>
+    <color name="q_theme_3">#1E3A5F</color>
+    <color name="q_theme_4">#14532D</color>
+    <color name="q_theme_5">#4C1D95</color>
+    <color name="q_theme_6">#7F1D1D</color>
+    <color name="q_theme_7">#78350F</color>
+    <color name="q_theme_8">#0F766E</color>
+    <color name="q_theme_9">#334155</color>
+    <color name="q_theme_10">#F1F5F9</color>
+</resources>
